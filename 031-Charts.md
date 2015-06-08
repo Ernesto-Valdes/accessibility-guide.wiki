@@ -26,8 +26,8 @@ and in html again you can use it like:
 
 ``` html 
 <div ng-app='myApp'>
-    <div ng-controller='myCtrl'>
-        <nvd3 options='options' data='data'></nvd3>
-    </div>
+  <div ng-controller='myCtrl'>
+    <nvd3 options='options' data='data'></nvd3>
+  </div>
 </div>
 ```

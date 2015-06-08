@@ -1,4 +1,49 @@
-Hi there! Welcome to jswiki.
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra et urna egestas, dictum mollis velit. Sed enim leo, varius id sagittis ac, interdum id lacus. Integer porta ac dui vel tincidunt. In non nibh congue, blandit diam at, rhoncus lacus. Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et quam sagittis facilisis. Maecenas aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim. Fusce vitae malesuada nulla, nec viverra tortor. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nullam pellentesque in erat interdum venenatis. Vivamus ut dolor sed lacus maximus eleifend. Quisque pharetra, nibh vitae ultricies commodo, neque justo feugiat diam, id viverra elit enim vitae quam. Phasellus vestibulum tellus ac massa vestibulum aliquam.
+
+
+## Variable declarations
+
+One `var` statement must be used per variable assignment. These must be declared at the top of the function in which they are being used.
+
+``` javascript
+// GOOD:
+var string = 'Hello';
+var int = 13;
+var obj = {};
+
+// GOOD:
+var string = 'string';
+var array = [
+  'monday', 'tuesday', 'friday'
+];
+
+// BAD:
+var string = 'Hello';var int = 13;var obj = {};
+```
+
+
+## Naming
+
+All properties, functions and methods must use lowercase camelCase:
+
+``` javascript 
+var myUsername = 'bill';
+var dataArray = [
+  'Monday', 'Tuesday', 'Friday'
+];
+```
+
+Constants must be uppercase with spaces delimited by underscores:
+
+``` javascript 
+var env = {
+  PRODUCTION:  'production',
+  DEVELOPMENT: 'development',
+  TESTING:     'testing'
+};
+```
+
+
 
 This wiki indexes libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
 

@@ -1,3 +1,5 @@
+> Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et quam sagittis facilisis. Maecenas aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim.
+
 ## Doctype and layout
 
 All documents must be using the HTML5 doctype and the <html> element should have a "lang" attribute. The `<head>` should also at a minimum include "viewport" and "charset" meta tags.
@@ -38,21 +40,15 @@ Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et qua
 
 Fusce vitae malesuada nulla, nec viverra tortor. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nullam pellentesque in erat interdum venenatis. Vivamus ut dolor sed lacus maximus eleifend. Quisque pharetra, nibh vitae ultricies commodo, neque justo feugiat diam, id viverra elit enim vitae quam.
 
+``` html
+<!doctype html>
+<!--[if lt 10]><html lang="en" class="ie ie9"><![endif]-->
+<!--[if gt IE 10]><!--><html lang="en"> <!--<![endif]-->
+```
 
-
-This is a handmade list with the best resources, guides and tools for Front-end Developers.
-
-Please, don't be shy: any change or improves are welcome.
 
 ## _What is front-end development?_
-> Front-end  or  client-side  development  is  a relatively obscure Internet discipline. Historically,
-> this  role  has been known under several aliases, htmler, web designer, coder, frontender and so on,
-> but  its  core  functions remain the same while expanding with the progress of the Internet. It is a
-> hinge  role  that  requires  both  aesthetic  sensitivity  and  programmatic  rigor. To many people,
-> client-side  development  might  be  perceived  as  'making  things pretty' and, while it is a valid
-> comment  since we do make things look good, as good-looking things sell better, there are many other
-> technologies that fall within this field that might be usually overlooked.
-> [Source: The Guardian](http://www.guardian.co.uk/help/insideguardian/2009/sep/28/blogpost)
+
 
 ## Want hired a front-end developer?
 * A list of questions you can use to help [interview potential candidates](https://github.com/darcyclarke/Front-end-Developer-Interview-Questions) for a front-end development position. Created by [Darcy Clarke](https://github.com/darcyclarke/)

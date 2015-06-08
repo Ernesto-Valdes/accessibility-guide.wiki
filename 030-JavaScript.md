@@ -44,6 +44,24 @@ var env = {
 ```
 
 
+## Comments
+Comments should be used to explain anything that may be unclear when you return to it in six months time. Single line comments should be used for all inline comments that do not form part of the documentation.
+
+``` javascript
+// Export the function to either the exports or global object depending
+// on the current environment. This can be either an AMD module, CommonJS
+if (typeof module.define === 'function' && module.define.amd) {
+  module.define('broadcast', function () {
+    return Broadcast;
+  });
+} else if (module.exports) {
+  module.exports = Broadcast;
+} else {
+  module.Broadcast = Broadcast;
+}
+```
+
+**************
 
 This wiki indexes libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
 

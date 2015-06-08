@@ -1,6 +1,6 @@
 ## Doctype and layout
 
-All documents must be using the HTML5 doctype and the <html> element should have a "lang" attribute. The <head> should also at a minimum include "viewport" and "charset" meta tags.
+All documents must be using the HTML5 doctype and the <html> element should have a "lang" attribute. The `<head>` should also at a minimum include "viewport" and "charset" meta tags.
 
 ```html
 <!doctype html>

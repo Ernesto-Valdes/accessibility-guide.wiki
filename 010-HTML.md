@@ -1,3 +1,22 @@
+## Doctype and layout
+
+All documents must be using the HTML5 doctype and the <html> element should have a "lang" attribute. The <head> should also at a minimum include "viewport" and "charset" meta tags.
+
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Example Site</title>
+  </head>
+  <body></body>
+</html>
+```
+
+
+
+
 This is a handmade list with the best resources, guides and tools for Front-end Developers.
 
 Please, don't be shy: any change or improves are welcome.

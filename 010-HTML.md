@@ -47,20 +47,6 @@ Fusce vitae malesuada nulla, nec viverra tortor. Pellentesque habitant morbi tri
 ```
 
 
-## _What is front-end development?_
-
-
-## Want hired a front-end developer?
-* A list of questions you can use to help [interview potential candidates](https://github.com/darcyclarke/Front-end-Developer-Interview-Questions) for a front-end development position. Created by [Darcy Clarke](https://github.com/darcyclarke/)
-+ [Great user experiences require great Front-End Development](http://www.uxmatters.com/mt/archives/2012/04/great-user-experiences-require-great-front-end-development.php) by [UX Matters](http://www.uxmatters.com)
-
-## Looking for a job?
-* [Authentic Jobs](http://www.authenticjobs.com/#search=front%20end)
-* [Stackoverflow Careers](http://careers.stackoverflow.com/jobs?searchTerm=front+end)
-* [Linkedin Jobs](http://www.linkedin.com/vsearch/j?orig=JSHP&keywords=front+end)
-* [Betabeers](http://betabeers.com/post/?category_id=1) (Spain)
-* [Domestika](http://www.domestika.org/en/search/jobs?utf8=%E2%9C%93&query=front+end) (Spain)
-
 ## Best Practices
 * [[Architecture for CSS]]
 * [[CSS Sprites]]

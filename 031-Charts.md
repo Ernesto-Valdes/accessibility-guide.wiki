@@ -5,7 +5,29 @@
 
 [D3.js](http://d3js.org/)  is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
 
-## NVD3
+## Angular NVD3
 
-[NVD3.js](http://www.amcharts.com/) is a robust charting tool that will suit any dataviz need.
+[NVD3.js](https://github.com/krispo/angular-nvd3) is a robust charting tool that will suit any dataviz need.
 Available JavaScript Charts contains all regular chart types, or JavaScript Stock Chart which adds advanced Stock chart type.
+
+### Basic usage
+
+Inject nvd3 directive into angular module, set up some chart options and push some data to the controller:
+
+```js
+angular.module('myApp', ['nvd3']).controller('myCtrl', 
+  function('$scope'){
+    $scope.options = { /* JSON data */ };
+    $scope.data = { /* JSON data */ }
+  });
+```
+
+and in html again you can use it like:
+
+``` html 
+<div ng-app='myApp'>
+    <div ng-controller='myCtrl'>
+        <nvd3 options='options' data='data'></nvd3>
+    </div>
+</div>
+```

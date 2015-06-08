@@ -14,6 +14,29 @@ All documents must be using the HTML5 doctype and the <html> element should have
 </html>
 ```
 
+## Forms
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra et urna egestas, dictum mollis velit. Sed enim leo, varius id sagittis ac, interdum id lacus. Integer porta ac dui vel tincidunt. In non nibh congue, blandit diam at, rhoncus lacus. Phasellus vestibulum tellus ac massa vestibulum aliquam.
+
+```html
+<!-- Code Template -->
+<label for="field-email">email</label>
+<input type="email" id="field-email" name="email" value="" />
+```
+
+## Targeting Internet Explorer
+
+Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et quam sagittis facilisis. Maecenas aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim.
+
+``` html
+<!doctype html>
+<!--[if lt 10]><html lang="en" class="ie ie9"><![endif]-->
+<!--[if gt IE 10]><!--><html lang="en"> <!--<![endif]-->
+```
+
+## Another
+
+Fusce vitae malesuada nulla, nec viverra tortor. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nullam pellentesque in erat interdum venenatis. Vivamus ut dolor sed lacus maximus eleifend. Quisque pharetra, nibh vitae ultricies commodo, neque justo feugiat diam, id viverra elit enim vitae quam.
 
 
 

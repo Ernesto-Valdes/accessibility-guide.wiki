@@ -6,6 +6,7 @@ Please, don't be shy: any change or improves are welcome.
 
 - [Front-end-Wiki](https://github.com/brunogarcia/Front-end-Wiki/wiki)
 
+- [](http://docs.ckan.org/en/ckan-2.0.2/css-coding-standards.html)
 
 
 ## Want hired a front-end developer?

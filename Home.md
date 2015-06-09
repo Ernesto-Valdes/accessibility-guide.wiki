@@ -22,6 +22,10 @@ You can also review other sources like:
 
 
 ## CSS
+Take a look at our [[CSS documentation]] on some standards and best practices for our projects.  
+
+You can also review other sources like: 
+
 * [[CSS3]]
 * [[Documentation]]
 * [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources)
@@ -32,6 +36,10 @@ You can also review other sources like:
 
 
 ## Javascript
+Take a look at our [[JavaScript documentation]] on some standards and best practices for our projects.  
+
+You can also review other sources like: 
+
 * [JS Wiki](https://github.com/bebraw/jswiki/wiki) Libraries and resources available for JavaScript. 
 * [TypeScript](http://microjs.com/) Micro-Frameworks and Micro-Libraries for Fun and Profit!
 * [[References]]

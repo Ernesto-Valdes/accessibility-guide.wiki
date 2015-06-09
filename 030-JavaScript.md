@@ -1,3 +1,10 @@
+## References
+
+- [JS Best Practices](http://www.w3schools.com/js/js_best_practices.asp)
+- [Front End Guidelines](https://github.com/bendc/frontend-guidelines)
+
+
+
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra et urna egestas, dictum mollis velit. Sed enim leo, varius id sagittis ac, interdum id lacus. Integer porta ac dui vel tincidunt. In non nibh congue, blandit diam at, rhoncus lacus. Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et quam sagittis facilisis. Maecenas aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim. 
 
 

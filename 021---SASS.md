@@ -5,14 +5,19 @@
 
 ## Use Variables
 
-Think of variables as a way to store information that you want to reuse throughout your stylesheet. You can store things like colors, font stacks, or any CSS value you think you'll want to reuse. Sass uses the $ symbol to make something a variable. Here's an example:
+Think of variables as a way to store information that you want to reuse throughout your stylesheet. Here's an example:
 
 
 ```css
 $color-primary:  blue;
 $border-radius: 5px;
 
-body {
+box {
+  background-color: $color-primary;
+  border-radius: $border-radius;
+}
+
+button {
   background-color: $color-primary;
   border-radius: $border-radius;
 }

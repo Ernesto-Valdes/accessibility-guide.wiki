@@ -7,42 +7,42 @@
 
 
 ## TODO
-- [ ] a task list item
-- [ ] another task here
-- [ ] task incomplete
-- [x] task completed
+- [ ] rules
+- [ ] front end intro
+- [ ] links to each topic homepage
+
+
+## HTML
+Take a look at our [[HTML documentation]] on some standards and best practices for our projects.  
+
+You can also review other sources like: 
+
+* [[HTML5]]
+* [[References]]
 
 
 ## CSS
 * [[CSS3]]
 * [[Documentation]]
-* [[Preprocessors]]: [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources), [Sass](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
+* [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources)
+* [SASS](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
 * [[Performance]]
 * [[Reset]]
-* [[Reference]]
-
-
-## HTML
-* [[IE Hacks]]
-* [[HTML5]]
-* [[Template Engine]]
+* [[References]]
 
 
 ## Javascript
 * [JS Wiki](https://github.com/bebraw/jswiki/wiki) Libraries and resources available for JavaScript. 
-* [JS Territory](http://jster.net/) Find all the most useful Javascript tools and libraries. 
-* [JS Game Wiki](https://github.com/DaRaFF/jsgamewiki) A collection of good links for gaming with javascript
-* [Micro JS](http://microjs.com/) Micro-Frameworks and Micro-Libraries for Fun and Profit!
-* [JS Pkg](http://jspkg.com/) JavaScript package host
+* [TypeScript](http://microjs.com/) Micro-Frameworks and Micro-Libraries for Fun and Profit!
+* [[References]]
 
 
 ## Frameworks
-* [What is a Front-end framework?](http://en.wikipedia.org/wiki/Cascading_Style_Sheets#CSS_frameworks)
-* [Selecting the right Front-End solution](http://www.mutualmobile.com/2012/11-criteria-for-selecting-the-right-front-end-solution/)
-* By Layout: [HTML5](https://github.com/brunogarcia/Front-end-Wiki/wiki/HTML5#wiki-frameworks), [Responsive](https://github.com/brunogarcia/Front-end-Wiki/wiki/Responsive-Layout), [Static](https://github.com/brunogarcia/Front-end-Wiki/wiki/Static-Layout)
-* By Preprocessor: [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources), [SASS](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
-* By Device: [[Mobile & TouchScreen]]
-* By Brand: [Bootstrap](https://github.com/brunogarcia/Front-end-Wiki/wiki/Bootstrap)
+
+Frameworks are great starting points that include a tested grid system as well as reusable components and many interactive components with JavaScript
+
+* [Bootstrap](https://github.com/brunogarcia/Front-end-Wiki/wiki/Bootstrap)
+* [Foundation](https://github.com/brunogarcia/Front-end-Wiki/wiki/Bootstrap)
 
 
 ## Others

@@ -31,3 +31,13 @@ and in html again you can use it like:
   </div>
 </div>
 ```
+
+## Angular Chart
+
+[Angular Chart](http://jtblin.github.io/angular-chart.js/) is a native AngularJS directives for Chart.js.
+
+
+## Angular Map
+
+[Angular Google Maps](https://github.com/angular-ui/angular-google-maps) is a set of directives (part of angular-ui) written in CoffeeScript and Javascript which integrate Google Maps in an AngularJS applications.
+

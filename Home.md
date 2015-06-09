@@ -5,6 +5,12 @@
 * [Front-end-Wiki](https://github.com/brunogarcia/Front-end-Wiki/wiki)
 * [CSS Coding Standards](http://docs.ckan.org/en/ckan-2.0.2/css-coding-standards.html)
 
+## TODO
+- [ ] a task list item
+- [ ] another task here
+- [ ] task incomplete
+- [x] task completed
+
 
 ## CSS
 * [[CSS3]]

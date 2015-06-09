@@ -19,6 +19,7 @@ You can also review other sources like:
 
 * [HTML Styleguide](http://www.w3schools.com/html/html5_syntax.asp)
 * [HTML Best Practices](https://github.com/hail2u/html-best-practices)
+* [HTML - Frontend Guidelines](https://github.com/bendc/frontend-guidelines#html)
 
 
 ## CSS
@@ -27,7 +28,7 @@ Take a look at our [CSS documentation](https://github.com/Ernesto-Valdes/accessi
 You can also review other sources like: 
 
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Writing_efficient_CSS)
-* [Documentation](https://github.com/bendc/frontend-guidelines#css)
+* [CSS - Frontend Guidelines](https://github.com/bendc/frontend-guidelines#css)
 * [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources)
 * [SASS](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
 

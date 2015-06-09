@@ -55,6 +55,7 @@ All documents must be using the HTML5 doctype and the <html> element should have
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra et urna egestas, dictum mollis velit. Sed enim leo, varius id sagittis ac, interdum id lacus. Integer porta ac dui vel tincidunt. In non nibh congue, blandit diam at, rhoncus lacus. Phasellus vestibulum tellus ac massa vestibulum aliquam.
 
+
 ```html
 <!-- Code Template -->
 <label for="fieldName">email</label>
@@ -62,6 +63,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra 
 ```
 
 ### Email Field
+
+However, HTML5 defines 13 new field types, and for reasons that will become clear in a moment, there is no reason not to start using them.
 
 ```html
 <!-- Code Template -->

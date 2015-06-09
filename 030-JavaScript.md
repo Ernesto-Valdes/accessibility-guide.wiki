@@ -71,7 +71,7 @@ $(el).hide();
 ```
 
 **IE8+**
-``js
+```js
 el.style.display = 'none';
 ```
 

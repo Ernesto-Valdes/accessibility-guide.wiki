@@ -57,9 +57,25 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc est ante, viverra 
 
 ```html
 <!-- Code Template -->
-<label for="field-email">email</label>
-<input type="email" id="field-email" name="email" value="" />
+<label for="fieldName">email</label>
+<input type="text" id="fieldName" name="name" value="" />
 ```
+
+### Email Field
+
+```html
+<!-- Code Template -->
+<label for="fieldEmail">email</label>
+<input type="email" id="fieldEmail" name="email" value="" />
+```
+
+### URL Field
+```html
+<!-- Code Template -->
+<label for="fieldEmail">email</label>
+<input type="email" id="fieldEmail" name="email" value="" />
+```
+
 
 ## Targeting Internet Explorer
 

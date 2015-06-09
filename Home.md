@@ -17,8 +17,8 @@ Take a look at our [[HTML documentation]] on some standards and best practices f
 
 You can also review other sources like: 
 
-* [[HTML5]]
-* [[References]]
+* [HTML Styleguide](http://www.w3schools.com/html/html5_syntax.asp)
+* [HTML Best Practices](https://github.com/hail2u/html-best-practices)
 
 
 ## CSS

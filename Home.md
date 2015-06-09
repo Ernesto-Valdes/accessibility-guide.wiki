@@ -22,17 +22,14 @@ You can also review other sources like:
 
 
 ## CSS
-Take a look at our [[CSS documentation]] on some standards and best practices for our projects.  
+Take a look at our [CSS documentation](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/2.00-CSS) on some standards and best practices for our projects.  
 
 You can also review other sources like: 
 
-* [[CSS3]]
-* [[Documentation]]
+* [CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Writing_efficient_CSS)
+* [Documentation](https://github.com/bendc/frontend-guidelines#css)
 * [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources)
 * [SASS](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
-* [[Performance]]
-* [[Reset]]
-* [[References]]
 
 
 ## Javascript

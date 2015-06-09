@@ -23,7 +23,9 @@
 </html>
 ```
 
-## Page Title - Optimal Format
+## Page Title - 
+
+Optimal Format - aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim.
 
 ``` html 
 <title>Primary Keyword - Secondary Keyword | Brand Name</title>
@@ -42,8 +44,10 @@ All documents must be using the HTML5 doctype and the <html> element should have
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Page Title</title>
+    <!-- CSS References -->
   </head>
   <body></body>
+  <!-- JS References -->
 </html>
 ```
 

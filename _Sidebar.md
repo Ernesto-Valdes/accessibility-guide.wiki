@@ -1,5 +1,5 @@
 <ul>
-<li><a href="/wiki">Home</a></li>
+<li><a href="https://github.com/Ernesto-Valdes/accessibility-guide/wiki">Home</a></li>
 <li><a href="#">HTML</a></li>
 <li><a href="#">CSS</a>
   <ul>

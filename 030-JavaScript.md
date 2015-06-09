@@ -64,7 +64,7 @@ if (typeof module.define === 'function' && module.define.amd) {
 
 ## You Might Not Need jQuery
 
-### Show
+### Hide
 **jQuery**
 ```js
 $(el).hide();
@@ -90,7 +90,6 @@ el.style.display = '';
 
 ### Add Class
 
-### Show
 **jQuery** 
 ```js 
 $(el).addClass(className);
@@ -104,7 +103,20 @@ else
   el.className += ' ' + className;
 ```
 
-[Others](http://youmightnotneedjquery.com/)
+## Remove
+
+**jQuery** 
+```js 
+$(el).remove();
+```
+
+** IE8+**
+
+```js 
+el.parentNode.removeChild(el);
+```
+
+If you want to see [Others](http://youmightnotneedjquery.com/).
 
 
 

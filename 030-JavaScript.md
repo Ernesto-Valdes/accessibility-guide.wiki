@@ -103,14 +103,14 @@ else
   el.className += ' ' + className;
 ```
 
-## Remove
+### Remove
 
 **jQuery** 
 ```js 
 $(el).remove();
 ```
 
-** IE8+**
+**IE8+**
 
 ```js 
 el.parentNode.removeChild(el);

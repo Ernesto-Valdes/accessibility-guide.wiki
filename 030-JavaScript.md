@@ -65,13 +65,34 @@ if (typeof module.define === 'function' && module.define.amd) {
 ## You Might Not Need jQuery
 
 ### Show
-jQuery  | IE8+
-------------- | -------------
+jQuery           | IE8+
+---------------- | -------------
 `$(el).hide();`  | `el.style.display = 'none';`
+
+
+### Show
+jQuery           | IE8+
+---------------- | -------------
+`$(el).show();`  | `el.style.display = '';`
+
+
+### Add Class
+
+### Show
+jQuery           | IE8+
+---------------- | -------------
+`$(el).addClass(className);`  | ```if (el.classList)
+  el.classList.add(className);
+else
+  el.className += ' ' + className;```
 
 JQUERY
 
 IE8+
+if (el.classList)
+  el.classList.add(className);
+else
+  el.className += ' ' + className;
 
 
 

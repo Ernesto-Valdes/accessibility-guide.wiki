@@ -1,3 +1,9 @@
+## References
+
+- [HTML Best Practice](https://github.com/hail2u/html-best-practices)
+- [HTML Best Practice for SEO](http://focusdesigner.com/html-best-practices-for-effective-seo/)
+
+
 > Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et quam sagittis facilisis. Maecenas aliquet porta efficitur. Donec pretium ultricies ex, eu scelerisque nunc commodo ut. Maecenas porttitor facilisis dignissim.
 
 ## Page Structure
@@ -88,6 +94,23 @@ Suspendisse nec nunc vitae lectus malesuada finibus. Vestibulum eget enim et qua
 <!doctype html>
 <!--[if lt 10]><html lang="en" class="ie ie9"><![endif]-->
 <!--[if gt IE 10]><!--><html lang="en"> <!--<![endif]-->
+```
+
+
+## Avoid Inline Styles
+
+When you're hard at work on your markup, sometimes it can be tempting to take the easy route and sneak in a bit of styling.
+
+```html 
+<p style="color: red;">Avoid inline styles</p>
+```
+
+## All Images Require "Alt" Attributes
+
+It's easy to ignore the necessity for alt attributes within image tags. Nevertheless, it's very important, for accessibility and validation reasons, that you take an extra moment to fill these sections in.
+
+```html 
+<img src="david-portrait.jpg" alt="David Portrait" />
 ```
 
 ## Another

@@ -40,7 +40,7 @@ You can also review other sources like:
 
 * [JS Wiki](https://github.com/bebraw/jswiki/wiki) Libraries and resources available for JavaScript. 
 * [TypeScript](http://microjs.com/) Micro-Frameworks and Micro-Libraries for Fun and Profit!
-* [[References]]
+* [JavaScript Best Practices](http://www.w3schools.com/js/js_best_practices.asp)
 
 
 ## Github Workflow & Best Practices

@@ -13,7 +13,7 @@
 
 
 ## HTML
-Take a look at our [[HTML documentation]] on some standards and best practices for our projects.  
+Take a look at our [HTML documentation](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/1.00-HTML) on some standards and best practices for our projects.  
 
 You can also review other sources like: 
 

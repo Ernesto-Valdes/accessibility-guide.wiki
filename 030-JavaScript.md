@@ -79,12 +79,16 @@ jQuery           | IE8+
 ### Add Class
 
 ### Show
-jQuery           | IE8+
----------------- | -------------
-`$(el).addClass(className);`  | ```if (el.classList)
+**jQuery** 
+`$(el).addClass(className);` 
+
+**IE8+**
+```
+if (el.classList)
   el.classList.add(className);
 else
-  el.className += ' ' + className;```
+  el.className += ' ' + className;
+```
 
 JQUERY
 

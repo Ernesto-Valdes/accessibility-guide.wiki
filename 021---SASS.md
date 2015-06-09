@@ -12,7 +12,7 @@ Think of variables as a way to store information that you want to reuse througho
 $color-primary:  blue;
 $border-radius: 5px;
 
-box {
+.box {
   background-color: $color-primary;
   border-radius: $border-radius;
 }
@@ -26,7 +26,7 @@ button {
 
 ## Mixins
 
-Some things in CSS are a bit tedious to write, especially with CSS3 and the many vendor prefixes that exist. A mixin lets you make groups of CSS declarations that you want to reuse throughout your site. You can even pass in values to make your mixin more flexible. A good use of a mixin is for vendor prefixes. Here's an example for border-radius.
+A mixin lets you make groups of CSS declarations that you want to reuse throughout your site. You can even pass in values to make your mixin more flexible. Here's an example for border-radius.
 
 ``` css
 @mixin border-radius($radius) {

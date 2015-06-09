@@ -80,7 +80,7 @@ el.style.display = 'none';
 **jQuery**
 ```js
 $(el).show();
-```  | 
+```
 
 **IE8+**
 ```js

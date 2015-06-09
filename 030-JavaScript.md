@@ -80,10 +80,12 @@ jQuery           | IE8+
 
 ### Show
 **jQuery** 
-`$(el).addClass(className);` 
+```js 
+$(el).addClass(className);
+``` 
 
 **IE8+**
-```
+```js
 if (el.classList)
   el.classList.add(className);
 else

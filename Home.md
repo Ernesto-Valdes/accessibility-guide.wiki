@@ -45,6 +45,26 @@ You can also review other sources like:
 * [[References]]
 
 
+## Github Workflow & Best Practices
+Take a look at our [[Github documentation]] on some standards and best practices for our projects.  
+
+You can also review other sources like: 
+
+* [[Github Workflow]]
+* [[Github Features]]
+
+
+## Front end Workflow
+Take a look at our [[Front end Workflow]] documentation on some standards and best practices for our projects.  
+
+You can also review other sources like: 
+
+* [[Yeoman]]
+* [[Bower]]
+* [[Grunt]]
+* [[Gulp]]
+* [[Yo]]
+
 ## Frameworks
 
 Frameworks are great starting points that include a tested grid system as well as reusable components and many interactive components with JavaScript

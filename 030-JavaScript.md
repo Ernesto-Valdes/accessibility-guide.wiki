@@ -64,10 +64,15 @@ if (typeof module.define === 'function' && module.define.amd) {
 
 ## You Might Not Need jQuery
 
+### Show
+jQuery  | IE8+
+------------- | -------------
+`$(el).hide();`  | `el.style.display = 'none';`
+
 JQUERY
-`$(el).hide();`
+
 IE8+
-`el.style.display = 'none';`
+
 
 
 **************

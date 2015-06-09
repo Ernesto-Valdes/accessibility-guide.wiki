@@ -1,9 +1,8 @@
-> This is a handmade list with the best resources, guides and tools for Front-end Developers. Please, don't be shy: any change or improvement are welcome.
+> This is a handmade list with the best practices, guides, resources and tools for Front-end Developers. Please, don't be shy: any change or improvement are welcome.
 
 
 ## REFERENCE
 * [Front-end-Wiki](https://github.com/brunogarcia/Front-end-Wiki/wiki)
-* [CSS Coding Standards](http://docs.ckan.org/en/ckan-2.0.2/css-coding-standards.html)
 
 
 ## TODO
@@ -15,7 +14,7 @@
 ## HTML
 Take a look at our [HTML documentation](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/1.00-HTML) on some standards and best practices for our projects.  
 
-You can also review other sources like: 
+You can also review other sources like:
 
 * [HTML Styleguide](http://www.w3schools.com/html/html5_syntax.asp)
 * [HTML Best Practices](https://github.com/hail2u/html-best-practices)
@@ -25,43 +24,50 @@ You can also review other sources like:
 ## CSS
 Take a look at our [CSS documentation](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/2.00-CSS) on some standards and best practices for our projects.  
 
-You can also review other sources like: 
+You can also review other sources like:
 
-* [CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Writing_efficient_CSS)
+* [Writting Efficient CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Writing_efficient_CSS)
 * [CSS - Frontend Guidelines](https://github.com/bendc/frontend-guidelines#css)
-* [LESS](https://github.com/brunogarcia/Front-end-Wiki/wiki/LESS-Resources)
+* [CSS Coding Standards](http://docs.ckan.org/en/ckan-2.0.2/css-coding-standards.html)
 * [SASS](https://github.com/brunogarcia/Front-end-Wiki/wiki/Sass-resources)
 
 
 ## Javascript
-Take a look at our [[JavaScript documentation]] on some standards and best practices for our projects.  
+Take a look at our [JavaScript documentation] on some standards and best practices for our projects.  
 
-You can also review other sources like: 
+You can also review other sources like:
 
-* [JS Wiki](https://github.com/bebraw/jswiki/wiki) Libraries and resources available for JavaScript. 
-* [TypeScript](http://microjs.com/) Micro-Frameworks and Micro-Libraries for Fun and Profit!
-* [JavaScript Best Practices](http://www.w3schools.com/js/js_best_practices.asp)
+* [JavaScript Best Practices - W3](http://www.w3.org/wiki/JavaScript_best_practices)
+* [JavaScript Best Practices - W3 School](http://www.w3schools.com/js/js_best_practices.asp)
+* [JavaScript - Frontend Guidelines](https://github.com/bendc/frontend-guidelines#javascript)
+
 
 
 ## Github Workflow & Best Practices
-Take a look at our [[Github documentation]] on some standards and best practices for our projects.  
+Take a look at our [Github documentation](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/4.00-Github-Workflow-&-Best-Practices) on some standards and best practices for our projects.  
 
-You can also review other sources like: 
+You can also review other sources like:
 
-* [[Github Workflow]]
-* [[Github Features]]
+* [Github Workflow](https://guides.github.com/introduction/flow/)
+* [Github Features](https://github.com/features)
 
 
 ## Front end Workflow
-Take a look at our [[Front end Workflow]] documentation on some standards and best practices for our projects.  
+Take a look at our [Front end Workflow](https://github.com/Ernesto-Valdes/accessibility-guide/wiki/5.00-Modern-Workflow) documentation on some standards and best practices for our projects.  
 
-You can also review other sources like: 
+You can also review other sources like:
 
-* [[Yeoman]]
-* [[Bower]]
-* [[Grunt]]
-* [[Gulp]]
-* [[Yo]]
+* [Yeoman](http://yeoman.io/)
+* [Bower](http://bower.io/)
+* [Grunt](http://gruntjs.com/)
+* [Gulp](http://gulpjs.com/)
+
+Also there are some great articles on front-end workflow:
+
+* [Front-end Tooling](https://speakerdeck.com/addyosmani/front-end-tooling-workflows)
+* [Good Front-end Architecture](http://www.sitepoint.com/good-front-end-architecture/)
+
+
 
 ## Frameworks
 
@@ -72,8 +78,6 @@ Frameworks are great starting points that include a tested grid system as well a
 
 
 ## Others
-* [[Image Sprites]]
-* [[Email Template]]
-* [Responsive Web Design](https://github.com/brunogarcia/Front-end-Wiki/wiki/Responsive-Layout)
-* [[Style Guide]]
-* [[Performance]]
+* [Chrome DevTools](https://developer.chrome.com/devtools)
+* [Optimize Performance](https://developers.google.com/web/fundamentals/performance/)
+* [TypeScript](http://www.typescriptlang.org/)
